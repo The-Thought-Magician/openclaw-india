@@ -148,10 +148,10 @@ def _check_frontmatter(front, folder_name, errors):
             )
 
     homepage = front.get("homepage")
-    if not homepage:
-        errors.append("homepage is missing")
-    elif not homepage.startswith("https://"):
+    if homepage and not homepage.startswith("https://"):
         errors.append("homepage must start with https://")
+    elif homepage and not re.fullmatch(r"https://\S+[A-Za-z0-9/_=#-]", homepage):
+        errors.append("homepage must be a bare URL with no trailing punctuation")
 
 
 def _check_india(metadata, area, errors):

@@ -39,6 +39,7 @@ metadata:
   It says the task in plain English and ends with the Indian terms people search for, in brackets.
   OpenClaw's skill search is lexical, so these terms decide whether the skill is found.
 - `homepage` is the official portal or API the skill relies on.
+  Leave it out when the skill has no single official portal, for example reading a festival recipe; never point it at a news article or survey.
 - `metadata.india.access` is one of:
   - `document`: works only from what the user sends (PDF, photo, SMS text, email, ticket).
   - `public_page`: reads a public page or open API with `web_fetch`; no login.

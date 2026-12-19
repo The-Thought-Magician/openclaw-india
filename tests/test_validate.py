@@ -113,6 +113,12 @@ class ValidateTextTest(SkillCase):
     def test_homepage_must_be_https(self):
         self.check(edit("homepage: https://www.irctc.co.in", "homepage: http://www.irctc.co.in"), "homepage")
 
+    def test_homepage_trailing_punctuation(self):
+        self.check(edit("homepage: https://www.irctc.co.in", "homepage: https://www.irctc.co.in:"), "trailing punctuation")
+
+    def test_homepage_is_optional(self):
+        self.assertEqual(validate.validate_text(edit("homepage: https://www.irctc.co.in\n", "")), [])
+
     def test_metadata_india_required(self):
         text = edit('"india":', '"other":')
         self.check(text, "metadata.india is missing")

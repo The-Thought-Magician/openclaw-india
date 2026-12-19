@@ -1,0 +1,69 @@
+---
+name: in-tn-temples
+description: Find Tamil Nadu HR&CE temple information, darshan tickets and online services (HRCE, temple darshan, Palani, Tiruchendur, temple ticket).
+homepage: https://tnhrce.gov.in
+metadata:
+  {
+    "openclaw": {
+      "emoji": "🛕",
+      "requires": {
+        "config": [
+          "browser.enabled"
+        ]
+      }
+    },
+    "india": {
+      "area": "state-tamil-nadu",
+      "access": "browser_login",
+      "languages": [
+        "ta",
+        "en"
+      ],
+      "users": [
+        "devotees"
+      ],
+      "evidence": "https://hrce.tn.gov.in",
+      "checked": "2026-12-19"
+    }
+  }
+---
+
+# HR&CE temples and darshan
+
+## When to use
+
+- "Palani darshan ticket"
+- "பழனி கோயில் தரிசன டிக்கெட் எப்படி?"
+- "Palani mandir ka darshan ticket kaise lein"
+
+## What you need
+
+The temple name, the date and the number of people. Ask for what is missing.
+
+## Steps
+
+1. Open https://hrce.tn.gov.in in the OpenClaw browser. https://tnhrce.gov.in returned a 403, so use the first.
+2. Find the temple and its online services. Read the timings and ticket options the page shows.
+3. To book, ask the user to log in themselves. Show the ticket details and amount before any submission.
+4. Do not state timings or prices from memory. If the temple has no online service, say so.
+5. If the site is down, shows an error page or a 502/503, stop, say the portal is unavailable, and ask the user to try later; do not retry in a loop.
+6. If a captcha or OTP appears, ask the user to type it in the browser themselves; never guess it or bypass it.
+7. If the page looks different from these steps or the menu item is missing, say so and point the user to the official page in Sources instead of guessing.
+
+## Approval
+
+Before pressing any button that submits, books, pays, files, cancels or sends, show the user exactly what will be submitted and wait for an explicit yes in chat. Never enter a payment PIN or UPI PIN. Ask the user to type any OTP or captcha themselves, or to send it in chat for this one use.
+
+## Privacy
+
+Never store full Aadhaar, PAN, bank account or card numbers in memory or files; show only the last four digits back.
+Do not keep passwords, OTPs or login details after the task.
+
+## Reply
+
+Timing or ticket status first, then how to book.
+Reply in the user's language, short, with the key fact first.
+
+## Sources
+
+https://hrce.tn.gov.in

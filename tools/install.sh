@@ -157,5 +157,10 @@ if [[ $DRY_RUN -eq 1 ]]; then
 else
   printf 'Done: %d installed, %d replaced, %d skipped, into %s\n' \
     "$INSTALLED" "$REPLACED" "$SKIPPED" "$DEST"
+  if [[ ${#SRC_DIRS[@]} -gt 200 ]]; then
+    printf 'OpenClaw loads at most 200 skills per folder by default. To load all of them, run:\n'
+    printf '  openclaw config set skills.limits.maxCandidatesPerRoot 5000\n'
+    printf '  openclaw config set skills.limits.maxSkillsLoadedPerSource 5000\n'
+  fi
   printf 'Start a new OpenClaw session, or run: openclaw gateway restart\n'
 fi
