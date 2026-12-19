@@ -15,10 +15,7 @@ from concurrent.futures import ThreadPoolExecutor
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-try:
-    from validate import validate_text
-except ImportError:  # validate.py is optional until it lands
-    validate_text = None
+from validate import validate_text  # noqa: E402
 
 STYLE_PATH = os.path.join(ROOT, "docs", "SKILL_STYLE.md")
 EXAMPLE_PATH = os.path.join(ROOT, "skills", "trains", "in-train-ticket-read", "SKILL.md")
@@ -282,8 +279,6 @@ def run(args, model_fn=None, out_root=ROOT, out=sys.stdout):
             print(prompt_for(selected[0]), file=out)
         return 0
 
-    if validate_text is None:
-        raise SystemExit("tools/validate.py is missing")
     model_fn = model_fn or get_model_fn()
     workers = max(1, min(args.workers, 8))
 
