@@ -1,6 +1,6 @@
 ---
 name: in-state-west-bengal-odisha
-description: India West Bengal and Odisha: 67 step-by-step guides for land records, ration cards, certificates and state services.
+description: India West Bengal and Odisha: 67 step-by-step guides for Lakshmir Bhandar, Duare Sarkar, Swasthya Sathi, Bhulekh, KALIA and cyclone alerts.
 homepage: https://github.com/The-Thought-Magician/openclaw-india
 metadata:
   {

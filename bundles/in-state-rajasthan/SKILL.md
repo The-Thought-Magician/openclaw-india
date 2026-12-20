@@ -1,6 +1,6 @@
 ---
 name: in-state-rajasthan
-description: India Rajasthan: 90 step-by-step guides for land records, ration cards, certificates and state services.
+description: India Rajasthan: 90 step-by-step guides for e-Mitra, Bhu Naksha, bijli bills, RBSE results, Chiranjeevi and certificates.
 homepage: https://github.com/The-Thought-Magician/openclaw-india
 metadata:
   {

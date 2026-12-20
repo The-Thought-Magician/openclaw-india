@@ -1,6 +1,6 @@
 ---
 name: in-state-maharashtra
-description: India Maharashtra: 84 step-by-step guides for land records, ration cards, certificates and state services.
+description: India Maharashtra: 84 step-by-step guides for 7/12 and ferfar, Aaple Sarkar, Mahavitaran bills, caste certificates and registration.
 homepage: https://github.com/The-Thought-Magician/openclaw-india
 metadata:
   {

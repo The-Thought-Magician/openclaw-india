@@ -1,6 +1,6 @@
 ---
 name: in-state-kerala
-description: India Kerala: 80 step-by-step guides for land records, ration cards, certificates and state services.
+description: India Kerala: 80 step-by-step guides for Akshaya centres, e-District certificates, KEAM, Karunya, land maps and lottery results.
 homepage: https://github.com/The-Thought-Magician/openclaw-india
 metadata:
   {

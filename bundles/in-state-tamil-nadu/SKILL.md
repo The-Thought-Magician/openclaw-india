@@ -1,6 +1,6 @@
 ---
 name: in-state-tamil-nadu
-description: India Tamil Nadu: 87 step-by-step guides for land records, ration cards, certificates and state services.
+description: India Tamil Nadu: 87 step-by-step guides for EB bills, e-Sevai, patta and FMB sketches, Magalir Urimai Thogai and certificates.
 homepage: https://github.com/The-Thought-Magician/openclaw-india
 metadata:
   {

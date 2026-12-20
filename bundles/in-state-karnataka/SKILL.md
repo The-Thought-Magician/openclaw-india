@@ -1,6 +1,6 @@
 ---
 name: in-state-karnataka
-description: India Karnataka: 96 step-by-step guides for land records, ration cards, certificates and state services.
+description: India Karnataka: 96 step-by-step guides for Bhoomi RTC, Gruha Lakshmi, Gruha Jyothi, Anna Bhagya, ESCOM bills and e-khata.
 homepage: https://github.com/The-Thought-Magician/openclaw-india
 metadata:
   {

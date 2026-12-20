@@ -1,6 +1,6 @@
 ---
 name: in-state-up
-description: India Uttar Pradesh: 85 step-by-step guides for land records, ration cards, certificates and state services.
+description: India Uttar Pradesh: 85 step-by-step guides for UPPCL bills, e-District certificates, IGRS Jansunwai, cane slips, FIR and circle rates.
 homepage: https://github.com/The-Thought-Magician/openclaw-india
 metadata:
   {

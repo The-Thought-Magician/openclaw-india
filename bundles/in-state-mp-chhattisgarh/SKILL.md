@@ -1,6 +1,6 @@
 ---
 name: in-state-mp-chhattisgarh
-description: India Madhya Pradesh and Chhattisgarh: 94 step-by-step guides for land records, ration cards, certificates and state services.
+description: India Madhya Pradesh and Chhattisgarh: 94 step-by-step guides for Bhuiyan land records, CSPDCL bills, paddy payments, Mahtari Vandan and certificates.
 homepage: https://github.com/The-Thought-Magician/openclaw-india
 metadata:
   {

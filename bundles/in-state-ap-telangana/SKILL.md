@@ -1,6 +1,6 @@
 ---
 name: in-state-ap-telangana
-description: India Andhra Pradesh and Telangana: 73 step-by-step guides for land records, ration cards, certificates and state services.
+description: India Andhra Pradesh and Telangana: 73 step-by-step guides for Meebhoomi, ration e-KYC, Rythu Bharosa, NTR pensions, APSRTC and Tirumala darshan.
 homepage: https://github.com/The-Thought-Magician/openclaw-india
 metadata:
   {

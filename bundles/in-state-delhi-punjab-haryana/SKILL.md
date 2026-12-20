@@ -1,6 +1,6 @@
 ---
 name: in-state-delhi-punjab-haryana
-description: India Delhi, Punjab and Haryana: 96 step-by-step guides for land records, ration cards, certificates and state services.
+description: India Delhi, Punjab and Haryana: 96 step-by-step guides for Delhi Jal Board and AQI rules, Punjab certificates, Haryana Parivar Pehchan and jamabandi.
 homepage: https://github.com/The-Thought-Magician/openclaw-india
 metadata:
   {

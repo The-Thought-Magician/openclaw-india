@@ -1,6 +1,6 @@
 ---
 name: in-state-bihar-jharkhand
-description: India Bihar and Jharkhand: 63 step-by-step guides for land records, ration cards, certificates and state services.
+description: India Bihar and Jharkhand: 63 step-by-step guides for Bihar jamabandi, dakhil-kharij, BSEB, BPSC, Jharkhand JAC, JBVNL bills and land records.
 homepage: https://github.com/The-Thought-Magician/openclaw-india
 metadata:
   {

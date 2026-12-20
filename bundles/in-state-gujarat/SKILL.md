@@ -1,6 +1,6 @@
 ---
 name: in-state-gujarat
-description: India Gujarat: 71 step-by-step guides for land records, ration cards, certificates and state services.
+description: India Gujarat: 71 step-by-step guides for 7/12 and 8A records, e-challan, GSEB results, i-Khedut, GSRTC and certificates.
 homepage: https://github.com/The-Thought-Magician/openclaw-india
 metadata:
   {
