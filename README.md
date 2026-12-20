@@ -57,11 +57,11 @@ Browser skills need the OpenClaw browser enabled (`browser.enabled`).
 ClawHub limits new skills per day, so the pack is also published as 42 area bundles, one per area folder, named `in-<area>`.
 Each bundle is one skill: an index of its tasks, with the full task files under `references/`.
 The agent reads the index, then opens only the task file that matches the request.
-Install one with the OpenClaw CLI, using the owner shown in the ClawHub search result:
+Install one with the OpenClaw CLI:
 
 ```bash
 openclaw skills search "india trains"
-openclaw skills install @owner/in-trains
+openclaw skills install @The-Thought-Magician/in-trains
 ```
 
 The bundles are built by `python3 tools/bundle.py` into `bundles/`.
