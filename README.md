@@ -52,6 +52,21 @@ Every description ends with the terms people search for, such as `(PNR, WL, RAC,
 
 Browser skills need the OpenClaw browser enabled (`browser.enabled`).
 
+## Install from ClawHub
+
+ClawHub limits new skills per day, so the pack is also published as 42 area bundles, one per area folder, named `in-<area>`.
+Each bundle is one skill: an index of its tasks, with the full task files under `references/`.
+The agent reads the index, then opens only the task file that matches the request.
+Install one with the OpenClaw CLI, using the owner shown in the ClawHub search result:
+
+```bash
+openclaw skills search "india trains"
+openclaw skills install @owner/in-trains
+```
+
+The bundles are built by `python3 tools/bundle.py` into `bundles/`.
+The install script above still installs all the single skills.
+
 ## Areas
 
 | National area | Skills | National area | Skills |

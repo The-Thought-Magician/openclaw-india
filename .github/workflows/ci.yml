@@ -20,6 +20,9 @@ jobs:
       - name: Validate skills
         run: python3 tools/validate.py
 
+      - name: Check area bundles are up to date
+        run: python3 tools/bundle.py --check
+
       - name: Run tests
         run: python3 -m unittest discover -s tests -q
 

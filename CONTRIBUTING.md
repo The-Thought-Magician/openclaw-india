@@ -10,10 +10,11 @@ If a skill's steps no longer match the official page, edit its `SKILL.md`, updat
 1. Pick the area folder under `skills/`, or a state folder for a state-only service.
 2. Create `skills/<area>/in-<task>/SKILL.md`, following [docs/SKILL_STYLE.md](docs/SKILL_STYLE.md).
    Copy a skill with the same access route as a starting point.
-3. Run the checks:
+3. Run the checks, and rebuild the ClawHub bundles with `python3 tools/bundle.py` after adding or changing a skill:
 
    ```bash
    python3 tools/validate.py
+   python3 tools/bundle.py
    python3 -m unittest discover -s tests -q
    ```
 
